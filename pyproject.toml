@@ -1,0 +1,23 @@
+[project]
+name = "mcromschem"
+version = "0.0.1"
+authors = [
+    { name="CERND_59" },
+]
+description = "A package to create computationnal redstone ROMs."
+readme = "README.md"
+requires-python = ">=3.14.7"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+license = "MIT"
+license-files = ["LICENSE"]
+
+[project.urls]
+Homepage = "https://github.com/CERND-59/mcromschem"
+Issues = "https://github.com/CERND-59/mcromschem/issues"
+
+[build-system]
+requires = ["hatchling >= 1.26"]
+build-backend = "hatchling.build"
